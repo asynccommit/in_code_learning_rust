@@ -5,3 +5,4 @@ pub mod maximize_greatness;
 pub mod arithmetic_triplets;
 pub mod sequential_digits;
 pub mod minimum_operations_to_make_array_continuous;
+pub mod find_the_highest_altitude;
